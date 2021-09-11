@@ -1,1 +1,0 @@
-<i>TTCModManager, GNU software created by TeamDoodz</i>
